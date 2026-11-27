@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name="" />
+  <group name="">
+
+    <!-- Per-group step lists. One entry per line; see CONSENSUS.md for grammar. -->
+    <entry name="leftSteps" type="String">
+      <default>25%
+1280
+2560
+50%</default>
+    </entry>
+    <entry name="centerSteps" type="String">
+      <default>50%
+2560</default>
+    </entry>
+    <entry name="rightSteps" type="String">
+      <default>25%
+1280
+2560
+50%</default>
+    </entry>
+    <entry name="stateSteps" type="String">
+      <default>NO_BORDER
+MAXIMIZED
+RESTORE</default>
+    </entry>
+
+    <!-- 0 = full screen, 1 = work area (clientArea, avoids panels) -->
+    <entry name="sizeBasis" type="Int">
+      <default>0</default>
+    </entry>
+
+    <entry name="wrapAround" type="Bool">
+      <default>true</default>
+    </entry>
+
+    <!-- delay after NO_BORDER before applying geometry, milliseconds -->
+    <entry name="applyDelayMs" type="Int">
+      <default>100</default>
+    </entry>
+
+    <!-- geometry read-back retries; 0 = no verification -->
+    <entry name="verifyRetries" type="Int">
+      <default>6</default>
+    </entry>
+
+    <!-- keep re-applying geometry for N seconds; 0 = off -->
+    <entry name="watchSeconds" type="Int">
+      <default>0</default>
+    </entry>
+
+    <!-- duplicate-launch guard, milliseconds; 0 = disable -->
+    <entry name="minGapMs" type="Int">
+      <default>0</default>
+    </entry>
+
+    <!-- 0 = auto (Output.devicePixelRatio) -->
+    <entry name="scaleOverride" type="Double">
+      <default>0</default>
+    </entry>
+
+    <entry name="debugLogging" type="Bool">
+      <default>false</default>
+    </entry>
+
+  </group>
+</kcfg>

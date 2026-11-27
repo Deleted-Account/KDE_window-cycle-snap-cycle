@@ -1,0 +1,15 @@
+# 开发文档（不进发布仓库）
+CONSENSUS.md
+HANDOFF.md
+
+# 构建/临时产物
+*.zip
+*.tar.gz
+*.appimage
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

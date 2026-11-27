@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KWin::SnapCycleConfigForm</class>
+ <widget class="QWidget" name="KWin::SnapCycleConfigForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>620</width>
+    <height>640</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tabSteps">
+      <attribute name="title">
+       <string>Steps</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="layoutSteps">
+       <item>
+        <widget class="QGroupBox" name="groupLeft">
+         <property name="title">
+          <string>Left — one width per line (X=0)</string>
+         </property>
+         <layout class="QVBoxLayout" name="layoutLeft">
+          <item>
+           <widget class="QPlainTextEdit" name="kcfg_leftSteps">
+            <property name="toolTip">
+             <string>One step per line: width in physical px (1920) or percent of screen (25%). Lines starting with # are ignored.</string>
+            </property>
+            <property name="maximumHeight">
+             <number>100</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupCenter">
+         <property name="title">
+          <string>Center — width per line, or startX:width</string>
+         </property>
+         <layout class="QVBoxLayout" name="layoutCenter">
+          <item>
+           <widget class="QPlainTextEdit" name="kcfg_centerSteps">
+            <property name="toolTip">
+             <string>One step per line: width (3840) or startX:width (1920:3840, 25%:50%). Both values accept percentages.</string>
+            </property>
+            <property name="maximumHeight">
+             <number>100</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupRight">
+         <property name="title">
+          <string>Right — one width per line (X=screen−width)</string>
+         </property>
+         <layout class="QVBoxLayout" name="layoutRight">
+          <item>
+           <widget class="QPlainTextEdit" name="kcfg_rightSteps">
+            <property name="toolTip">
+             <string>One step per line: width in physical px or percent of screen.</string>
+            </property>
+            <property name="maximumHeight">
+             <number>100</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupState">
+         <property name="title">
+          <string>State — one KWin state per line</string>
+         </property>
+         <layout class="QVBoxLayout" name="layoutState">
+          <item>
+           <widget class="QPlainTextEdit" name="kcfg_stateSteps">
+            <property name="toolTip">
+             <string>One state per line: NO_BORDER, MAXIMIZED, RESTORE, or combinations like NO_BORDER+MAXIMIZED.</string>
+            </property>
+            <property name="maximumHeight">
+             <number>100</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabSettings">
+      <attribute name="title">
+       <string>Settings</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="layoutSettings">
+       <item>
+        <widget class="QGroupBox" name="groupBehavior">
+         <property name="title">
+          <string>Behavior</string>
+         </property>
+         <layout class="QFormLayout" name="layoutBehavior">
+          <item row="0" column="0">
+           <widget class="QLabel" name="sizeBasisLabel">
+            <property name="text">
+             <string>Percentage basis</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="kcfg_sizeBasis">
+            <item>
+             <property name="text">
+              <string>Full screen</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Work area (avoid panels)</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="wrapAroundLabel">
+            <property name="text">
+             <string>Wrap around at end of cycle</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QCheckBox" name="kcfg_wrapAround">
+            <property name="text">
+             <string/>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="applyDelayLabel">
+            <property name="text">
+             <string>Delay after NO_BORDER (ms)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QSpinBox" name="kcfg_applyDelayMs">
+            <property name="maximum">
+             <number>5000</number>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="verifyRetriesLabel">
+            <property name="text">
+             <string>Geometry read-back retries (0=off)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QSpinBox" name="kcfg_verifyRetries">
+            <property name="maximum">
+             <number>50</number>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="watchSecondsLabel">
+            <property name="text">
+             <string>Re-apply geometry for N seconds (0=off)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QSpinBox" name="kcfg_watchSeconds">
+            <property name="maximum">
+             <number>120</number>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="minGapLabel">
+            <property name="text">
+             <string>Duplicate-press guard (ms, 0=off)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QSpinBox" name="kcfg_minGapMs">
+            <property name="maximum">
+             <number>5000</number>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="scaleOverrideLabel">
+            <property name="text">
+             <string>Scale override (0=auto)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QDoubleSpinBox" name="kcfg_scaleOverride">
+            <property name="decimals">
+             <number>3</number>
+            </property>
+            <property name="maximum">
+             <double>4.000000</double>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="debugLabel">
+            <property name="text">
+             <string>Enable debug logging (journalctl)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QCheckBox" name="kcfg_debugLogging">
+            <property name="text">
+             <string/>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupHelp">
+         <property name="title">
+          <string>Usage Help</string>
+         </property>
+         <layout class="QVBoxLayout" name="layoutHelp">
+          <item>
+           <widget class="QTextBrowser" name="helpBrowser">
+            <property name="html">
+             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+&lt;h3&gt;Shortcuts&lt;/h3&gt;
+&lt;p&gt;Assign in &lt;b&gt;System Settings → Shortcuts → KWin Scripts&lt;/b&gt; (search &amp;quot;Snap Cycle&amp;quot;). Defaults: Left=&lt;code&gt;Ctrl+Alt+1&lt;/code&gt;, Center=&lt;code&gt;Ctrl+Alt+2&lt;/code&gt;, Right=&lt;code&gt;Ctrl+Alt+3&lt;/code&gt;, State=&lt;code&gt;Meta+Shift+Up&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Step syntax (one step per line)&lt;/h3&gt;
+&lt;table border=&quot;0&quot; cellpadding=&quot;3&quot;&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;1920&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Width in physical pixels (auto-converted by screen scale)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;25%&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Width = 25% of the basis (screen or work area)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;1920:3840&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Explicit X and width in pixels&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;25%:50%&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Both X and width as percentages&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;p&gt;For Left: X=0; Right: X=screen−width; Center: horizontally centered. A two-value line always uses explicit X. Height always fills the screen. Blank lines and lines starting with &lt;code&gt;#&lt;/code&gt; are ignored.&lt;/p&gt;
+&lt;h3&gt;State group&lt;/h3&gt;
+&lt;p&gt;One state per line: &lt;code&gt;NO_BORDER&lt;/code&gt;, &lt;code&gt;MAXIMIZED&lt;/code&gt;, &lt;code&gt;RESTORE&lt;/code&gt;, or a combination such as &lt;code&gt;NO_BORDER+MAXIMIZED&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Notes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Disable and re-enable the script after changing settings (KWin does not hot-reload config).&lt;/li&gt;
+&lt;li&gt;Cycle position is in memory only — it resets to the first step after KWin restarts.&lt;/li&gt;
+&lt;li&gt;Each shortcut advances one step; the last step wraps around if enabled in Behavior.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/body&gt;&lt;/html&gt;</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

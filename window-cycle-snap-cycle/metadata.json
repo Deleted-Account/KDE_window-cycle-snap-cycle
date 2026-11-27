@@ -1,0 +1,29 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "luxxanna"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Cycle the focused window through configurable horizontal positions and widths, or KWin window states.",
+    "EnabledByDefault": false,
+    "Icon": "preferences-system-windows",
+    "Id": "window-cycle-snap-cycle",
+    "License": "GPL-3.0",
+    "Name": "Window Cycle Snap Cycle",
+    "ServiceTypes": [
+      "KWin/Script"
+    ],
+    "Version": "1.0.0",
+    "Website": "https://store.kde.org/"
+  },
+  "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+  "X-KDE-PluginKeyword": "window-cycle-snap-cycle",
+  "X-Plasma-API": "declarativescript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-APIX": "javascript",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "X-Plasma-MainScriptX": "code/main.js"
+}
